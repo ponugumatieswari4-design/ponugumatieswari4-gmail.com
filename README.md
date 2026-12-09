@@ -2,9 +2,11 @@
 
 ### Chemical Engineer | Process Engineer | Industrial Digitalization | Data Science
 
-\<p align="center">
-&#x20; \<img src="assets/dcs-control-room.gif" width="100%" alt="Female DCS operator in a refinery control room"/>
-\</p>
+<p align="center">
+  <img src="./Control%20Room%20Operator%20Storyboard%20Animation.gif"
+       width="100%"
+       alt="DCS Control Room Operator Animation">
+</p>
 
 ---
 
